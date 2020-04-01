@@ -8,6 +8,7 @@ This page contains a selection of interesting papers and other resources that ma
 
 ## BVH
 [Two level BVH in Cycles](https://wiki.blender.org/wiki/Source/Render/Cycles/BVH)
+[Stackless Kd-tree](https://www-sop.inria.fr/members/Stefan.Popov/media/StacklessKDTreeTraversal_EG07.pdf)
 
 ## Sampling
 [Blue-noise Dithered Sampling](https://www.arnoldrenderer.com/research/dither_abstract.pdf)
