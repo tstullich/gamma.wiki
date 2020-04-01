@@ -8,3 +8,6 @@ This page contains a selection of interesting papers and other resources that ma
 
 ## Sampling
 [Blue-noise Dithered Sampling](https://www.arnoldrenderer.com/research/dither_abstract.pdf)
+
+## Miscellaneous
+[Alan Wolfe's Blog](https://blog.demofox.org/)
