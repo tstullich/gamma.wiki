@@ -6,18 +6,16 @@ The project's timeline is divided into multiple phases. The tasks are allocated 
 
 ## Phase 1
 - [ ] Research linear algebra library
-- [ ] Integration of external dependencies (OpenImageIO)
-- [ ] Basic random number generator
-- [ ] Perspective Camera
-- [ ] Primary ray generation
-- [ ] Buffer object for data I/O on the CPU or GPU
+- [ ] Integration of external dependencies (OpenImageIO) (Oliver)
+- [ ] Basic random number generator (Tim)
+- [ ] Perspective Camera & Primary Ray generation (Tim)
 
 Milestone: The camera can be used to generate primary rays from the image plane, which can then be saved to a PNG image.
 
 ## Phase 2
-- [ ] Ray-triangle intersection test
-- [ ] Mesh loading
-- [ ] Bounding Volume Hierarchy
+- [ ] Ray-triangle intersection test (Tim)
+- [ ] Mesh loading (Oliver)
+- [ ] Bounding Volume Hierarchy (_TODO_)
 
 Milestone: Meshes consisting of triangles can be loaded and placed into the scene. The BVH can then assist the acceleration of the ray-triangle intersection test.
 
