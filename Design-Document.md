@@ -23,7 +23,7 @@ This section will list what kind of external tools and libraries will be used in
 
 1. [CUDA 10.2](https://docs.nvidia.com/cuda/) - For parallelizing the rendering passes.
 2. [glTF](https://www.khronos.org/gltf/) - Scene description and asset management.
-3. [OpenImageIO](https://github.com/OpenImageIO/oiio) - Loading and saving for various image formats.
+3. [OpenImageIO](https://github.com/OpenImageIO/oiio) - For loading textures and saving images in various formats.
 4. [GLM](https://glm.g-truc.net/0.9.8/index.html) - Used for linear algebra operations.
 5. [Vulkan](https://www.khronos.org/vulkan/) - Presentation layer for the real-time rendering mode.
 5. [Dear ImGUI](https://github.com/ocornut/imgui) - Immediate mode GUI for the real-time rendering mode.
