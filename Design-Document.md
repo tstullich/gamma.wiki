@@ -7,7 +7,7 @@ _As this is mainly a side project, the authors of this renderer do not assume an
 The goal of this project is to create a path tracer which incorporates modern parallel computing APIs and computer graphics techniques, in order to render images which are as photo-realistic as possible. The renderer should be able to handle arbitrary scene parameters and display its output in two different modes. The first mode is a standard, non-interactive offline rendering mode, which will output single images to permanent storage. The second mode is a real-time front-end, that allows for a limited degree of interactivity between the user and the scene. Due to the naturally parallel nature of ray tracing algorithms, a large focus on performance should be given during the implementation.
 
 # Features
-The following list describes some of the desired features for our path tracer. This list is flexible and more features can be added or removed in the future:
+The following list describes the planned features for our path tracer. This list is flexible and more features can be added or removed in the future:
 
 1. Flexible rendering layer (real-time or offline)
 2. Bounding Volume Hierarchies (SAH kd-tree or TLAS/BLAS)
@@ -23,6 +23,12 @@ This section will list what kind of external tools and libraries will be used in
 
 1. [CUDA 10.2](https://docs.nvidia.com/cuda/) - For parallelizing the rendering passes.
 2. [glTF](https://www.khronos.org/gltf/) - Scene description and asset management.
-3. [GLM](https://glm.g-truc.net/0.9.8/index.html) - Used for linear algebra operations.
-4. [Vulkan](https://www.khronos.org/vulkan/) - Presentation layer for the real-time rendering mode.
+3. [OpenImageIO](https://github.com/OpenImageIO/oiio) - Loading and saving for various image formats.
+4. [GLM](https://glm.g-truc.net/0.9.8/index.html) - Used for linear algebra operations.
+5. [Vulkan](https://www.khronos.org/vulkan/) - Presentation layer for the real-time rendering mode.
 5. [Dear ImGUI](https://github.com/ocornut/imgui) - Immediate mode GUI for the real-time rendering mode.
+
+Some of these dependencies will be bundled directly with _gamma's_ source code, but others will be required by the user to be installed ahead of time. The README will inform users which dependencies are needed before compilation.
+
+# Design
+This section will describe how individual features were implemented. As more features are added to _gamma_ this section will be updated accordingly.
