@@ -13,10 +13,11 @@ The following list describes the planned features for our path tracer. This list
 2. Bounding Volume Hierarchies (SAH kd-tree or TLAS/BLAS)
 3. Multiple Importance Sampling (Sobol, PCG, blue noise, etc.)
 4. Material support (Diffuse, dielectrics, etc.)
-5. Textures and filtering
-6. Perspective camera model support and geometric transforms
-7. Different types of light support (Area, Distant, Infinite)
-8. Volumetrics (Homogenous and heterogeneous volumes)
+5. Environment mapping
+6. Textures and filtering
+7. Perspective camera model support and geometric transforms
+8. Different types of light support (Area, Distant, Infinite)
+9. Volumetrics (Homogenous and heterogeneous volumes)
 
 # Technologies/Dependencies
 This section will list what kind of external tools and libraries will be used in order to implement the features described in the previous section. These dependencies will either be included as submodules or
