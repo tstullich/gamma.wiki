@@ -1,5 +1,8 @@
 This page contains a selection of interesting papers and other resources that may be relevant.
 
+# Parallel Computing
+[Wavefront Path tracing](https://research.nvidia.com/sites/default/files/pubs/2013-07_Megakernels-Considered-Harmful/laine2013hpg_paper.pdf) - Good resource for structuring a parallel path tracer on the GPU
+
 ## I/O
 [GLTF](https://www.khronos.org/gltf/)
 
