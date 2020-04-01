@@ -8,7 +8,7 @@ The project's timeline is divided into multiple phases. The tasks are allocated 
 - [ ] Integration of external dependencies (OpenImageIO, GLM)
 - [ ] Basic random number generator
 - [ ] Perspective Camera
-- [ ] Ray generation
+- [ ] Primary ray generation
 - [ ] Buffer object for data I/O on the CPU or GPU
 
 Milestone: The camera can be used to generate primary rays from the image plane, which can then be saved to a PNG image.
