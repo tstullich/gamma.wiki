@@ -5,7 +5,7 @@ Welcome! The purpose of this wiki is to provide a centralized knowledge base for
 The project's timeline is divided into multiple phases. The tasks are allocated in such a way that the completion of any given phase marks a certain milestone. This milestone will be described for each phase. There is no requirement of
 
 ## Phase 1
-- [ ] Research linear algebra library
+- [x] Research linear algebra library
 - [ ] Integration of external dependencies (OpenImageIO) (Oliver)
 - [ ] Basic random number generator (Tim)
 - [ ] Perspective Camera & Primary Ray generation (Tim)
