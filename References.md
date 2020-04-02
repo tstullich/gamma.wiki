@@ -1,13 +1,14 @@
 This page contains a selection of interesting papers and other resources that may be relevant.
 
-# Parallel Computing
-[Wavefront Path tracing](https://research.nvidia.com/sites/default/files/pubs/2013-07_Megakernels-Considered-Harmful/laine2013hpg_paper.pdf) - Good resource for structuring a parallel path tracer on the GPU
+## Path tracing on the GPU
+[Wavefront Path tracing](https://research.nvidia.com/sites/default/files/pubs/2013-07_Megakernels-Considered-Harmful/laine2013hpg_paper.pdf)  
+[Improving SIMD efficiency for parallel Monte Carlo light transport on the GPU](https://dl.acm.org/doi/10.1145/2018323.2018330)
 
 ## I/O
 [GLTF](https://www.khronos.org/gltf/)
 
 ## BVH
-[Two level BVH in Cycles](https://wiki.blender.org/wiki/Source/Render/Cycles/BVH)
+[Two level BVH in Cycles](https://wiki.blender.org/wiki/Source/Render/Cycles/BVH)  
 [Stackless Kd-tree](https://www-sop.inria.fr/members/Stefan.Popov/media/StacklessKDTreeTraversal_EG07.pdf)
 
 ## Sampling
