@@ -4,6 +4,7 @@ This page contains a selection of interesting papers and other resources that ma
 [Wavefront Path tracing](https://research.nvidia.com/sites/default/files/pubs/2013-07_Megakernels-Considered-Harmful/laine2013hpg_paper.pdf)  
 [Improving SIMD efficiency for parallel Monte Carlo light transport on the GPU](https://dl.acm.org/doi/10.1145/2018323.2018330)  
 [Blog Regarding Wavefront Path Tracing](https://jacco.ompf2.com/2019/07/18/wavefront-path-tracing/)
+[Implementation of a Wavefront Path Tracer](https://github.com/jbikker/lighthouse2)
 
 ## GPU Kernels For Path Tracing
 [Understanding the Efficiency of Ray Traversal on GPUs](https://www.nvidia.com/docs/IO/76976/HPG2009-Trace-Efficiency.pdf)  
