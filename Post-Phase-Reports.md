@@ -4,3 +4,10 @@ After every phase concludes, a small report will be written here documenting ess
 ## Phase 1
 ### Linear Algebra library
 After performing some research it became obvious that a linear algebra library would introduce too much overhead for the gamma project. A lack of support for intrinsic data types outside of some libraries, such as CUBLAS or CUTLASS for CUDA, led us to write custom vector classes that will more closely suit our needs. We expect the overhead for these data types to be fairly minimal, and we will make sure to test this claim later on once the project has advanced further.
+
+### Camera Integration
+Integrating a positional camera and primary ray generation proved more challenging than initially thought. The original idea was to adopt the linear transformations that PBRT had implemented into gamma, such that positioning the camera would be a simple task, but this idea turned out to be too complex for our purposes. Instead, the perspective camera has been implemented using a single 4x4 camera-to-world matrix model. When we generate primary rays, the ray origin is projected onto the image plane and the directional vector is transformed into world space using the camera-to-world matrix. As a verification step we replicated an image found in Peter Shirley's _Ray Tracing in One Weekend_ tutorial found [here](https://raytracing.github.io/books/RayTracingInOneWeekend.html#rays,asimplecamera,andbackground), which linearly interpolates the ray's y-direction across the image and compared it to our own implementation. The resulting image can be seen below:
+
+[![test.png](https://i.postimg.cc/mgHGwRZ3/test.png)](https://postimg.cc/QFhP82TV)
+
+The next step will be now to integrate some basic shapes that we can use for adding intersection tests into the renderer.
