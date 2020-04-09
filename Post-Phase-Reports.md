@@ -11,3 +11,14 @@ Integrating a positional camera and primary ray generation proved more challengi
 [![test.png](https://i.postimg.cc/mgHGwRZ3/test.png)](https://postimg.cc/QFhP82TV)
 
 The next step will be now to integrate some basic shapes that we can use for adding intersection tests into the renderer.
+
+## Phase 2
+
+### glTF loading
+glTF is a royalty-free 3D-scene transmission format by the Khronos Group. It can store complete scenes including geometry (with parent-child relationships), materials, textures, cameras and even animation. We used the [tinyglTF](https://github.com/syoyo/tinygltf) implementation of the specification. tinyglTF is a header-only glTF library that uses Niels Lohmann's json library.
+
+Example files for testing can be exported e.g. from Blender.
+
+In this phase we implemented the basics: Loading objects with name, location, rotation and scale. Cameras are loaded with the fov. Mesh objects are loaded with the geometry. Parent-Child relationships between objects are also loaded.
+The glTF loader will be extended regularly to support upcoming features such as materials.
+
