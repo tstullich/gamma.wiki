@@ -15,7 +15,7 @@ Milestone: The camera can be used to generate primary rays from the image plane,
 ## Phase 2
 - [ ] Ray-triangle intersection test (Tim)
 - [ ] Mesh loading (Oliver)
-- [ ] Bounding Volume Hierarchy (_TODO_)
+- [ ] Bounding Volume Hierarchy (Oliver)
 
 Milestone: Meshes consisting of triangles can be loaded and placed into the scene. The BVH can then assist the acceleration of the ray-triangle intersection test.
 
