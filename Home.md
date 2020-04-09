@@ -2,7 +2,7 @@
 Welcome! The purpose of this wiki is to provide a centralized knowledge base for this project. For an introduction to the planned design and features of this path tracer, please take a look at the [Design Document](https://github.com/tstullich/gamma/wiki/Design-Document). Below you will find a timeline split into multiple phases, which serve as rough estimations targets for minor releases. As this project expands, more details will be provided in this wiki, so please check back periodically.
 
 # Implementation Timeline
-The project's timeline is divided into multiple phases. The tasks are allocated in such a way that the completion of any given phase marks a certain milestone. This milestone will be described for each phase. There is no requirement of
+The project's timeline is divided into multiple phases. The tasks are allocated in such a way that the completion of any given phase marks a certain milestone. This milestone will be described for each phase.
 
 ## Phase 1
 - [x] Research linear algebra library
