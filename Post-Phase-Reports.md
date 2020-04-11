@@ -22,3 +22,9 @@ Example files for testing can be exported e.g. from Blender.
 In this phase we implemented the basics: Loading objects with name, location, rotation and scale. Cameras are loaded with the fov. Mesh objects are loaded with the geometry. Parent-Child relationships between objects are also loaded.
 The glTF loader will be extended regularly to support upcoming features such as materials.
 
+### Shape Interface and Intersection Tests
+_Coming soon_
+
+### Random Number Generation
+_Coming soon_
+
