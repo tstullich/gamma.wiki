@@ -13,7 +13,7 @@ The project's timeline is divided into multiple phases. The tasks are allocated 
 Milestone: The camera can be used to generate primary rays from the image plane, which can then be saved to a PNG image.
 
 ## Phase 2
-- [ ] Ray-triangle intersection test (Tim)
+- [x] Ray-triangle intersection test (Tim)
 - [ ] Mesh loading (Oliver)
 - [ ] Bounding Volume Hierarchy (Oliver)
 
