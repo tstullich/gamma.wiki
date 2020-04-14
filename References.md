@@ -23,7 +23,7 @@ This page contains a selection of interesting papers and other resources that ma
 [Blue-noise Dithered Sampling](https://www.arnoldrenderer.com/research/dither_abstract.pdf)
 
 ## Materials
-[Pixar Paper Describing PBR-based Shading](http://graphics.pixar.com/library/PhysicallyBasedLighting/paper.pdf)
+[Physically Based Lighting at Pixar](http://graphics.pixar.com/library/PhysicallyBasedLighting/paper.pdf)
 
 ## Miscellaneous
 [Alan Wolfe's Blog](https://blog.demofox.org/)
