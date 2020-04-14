@@ -7,7 +7,7 @@ The project's timeline is divided into multiple phases. The tasks are allocated 
 ## Phase 1
 - [x] Research linear algebra library
 - [ ] ~Integration of external dependencies (OpenImageIO)~ (Moved to later phase)
-- [ ] Basic random number generator (Tim)
+- [X] Basic random number generator (Tim)
 - [x] Perspective Camera & Primary Ray generation (Tim)
 
 Milestone: The camera can be used to generate primary rays from the image plane, which can then be saved to a PNG image.
