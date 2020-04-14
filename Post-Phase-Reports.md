@@ -26,5 +26,5 @@ The glTF loader will be extended regularly to support upcoming features such as 
 _Coming soon_
 
 ### Random Number Generation
-_Coming soon_
+We have created a random number generator using the Permuted Congruential Generator implementation found [here](https://www.pcg-random.org/). This generator was chosen since the implementation is quite simple, with low storage overhead compared to the Mersenne-Twister implementation from the C++ standard library. Another advantage is also the fact that PCG supports multiple streams, which is useful for generating uncorrelated random numbers for each sample per pixel. In the future it will be good to compare the PCG Sampler to low-discrepancy sequence generation algorithms, such as Sobol or Halton, to see how much of an improvement they give. 
 
