@@ -17,7 +17,8 @@ This page contains a selection of interesting papers and other resources that ma
 [SAH BVH Implementation](https://dl.acm.org/doi/abs/10.1145/1189762.1206075)  
 [Two level BVH in Cycles](https://wiki.blender.org/wiki/Source/Render/Cycles/BVH)  
 [Stackless Kd-tree](https://www-sop.inria.fr/members/Stefan.Popov/media/StacklessKDTreeTraversal_EG07.pdf)  
-[Spatial Splits in Bounding Volume Hierarchies](https://www.nvidia.com/docs/IO/77714/sbvh.pdf)
+[Spatial Splits in Bounding Volume Hierarchies](https://www.nvidia.com/docs/IO/77714/sbvh.pdf)  
+[A Ray-Box Intersection Algorithm and Efficient Dynamic Voxel Rendering](http://jcgt.org/published/0007/03/04/)
 
 ## Sampling
 [Blue-noise Dithered Sampling](https://www.arnoldrenderer.com/research/dither_abstract.pdf)
